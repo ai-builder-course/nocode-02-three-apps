@@ -1,0 +1,149 @@
+# Draw three apps you use
+
+Day 2, challenge 1. About 50 minutes. Nothing is built today. You draw how three apps you use every week are wired, and find the one that is not the shape it looks like.
+
+First exercise, or stuck on how to start? [How to approach exercises in this course?](https://ai-builder-course.com/c/no-code/approach)
+
+## Background and objectives
+
+The three apps are yours to pick: a messaging app, a bank, a map, a streaming service, a shop, a game. They are real apps, so draw only what you can see, and what your browser's tools show you.
+
+You use the four parts of any app (dining room, kitchen, storeroom, suppliers), the waiter called an API, a ticket with five lines, and the seven shapes. `WIRING.md` is the key. The folder `menu/` holds the drawings of the ten templates you will start from later. It is read only: ask Claude to read it, never to change it. Your drawings go in `drawings/`, as text drawings in a Markdown file, with the parts in [square brackets].
+
+## Before you start
+
+- Chrome is installed. You open its developer tools with Command, Option and I on a Mac, or F12 or Control, Shift and I on Windows. Then click the Network tab. Try it once on any page.
+- Read `WIRING.md`.
+
+## Before you ask Claude
+
+Write these in `ANSWERS.md`, under "Before I asked". Save the file before you ask for any drawing.
+
+1. **One decision.** Which three apps. Apps you know well are easy to draw but may all be the same shape. One very different app makes you think, and may be harder to see into. Say which you chose and why.
+2. **One prediction.** Which of your three will turn out to have no kitchen of its own, or to be a different shape from what it looks like? Write one name and one reason.
+
+## Step 1: Draw the app you know best
+
+Pick one thing you do in it, one tap: sending a message, searching a place. Before you ask, write one line each for the four parts: what is the dining room, is there a kitchen, is there a storeroom, are there suppliers. Guess. You will check Claude's drawing against your guess.
+
+Then ask Claude to draw the app as a text file in `drawings/`, with your tap. It should name the parts, say where each one runs, and write the ticket for your tap.
+
+Open the file. You should see something like this, from a made-up student's bus app:
+
+![A drawing in a file: four parts in square brackets, a ticket with five lines](readme-pictures/1-drawing.png)
+
+Read the ticket line by line. Which of the five lines can you check against what you know?
+
+<details>
+<summary>My drawing has one box called "the cloud"</summary>
+
+Which of the four parts is that box? Is it the waiter, the kitchen or the storeroom?
+</details>
+
+## Step 2: Draw an app you are not sure about
+
+Same way, with an app you picked because you can't say what it has inside. Guess the four parts first, then ask for the drawing.
+
+Look at the kitchen. Whose computer is it on? Does it have one of its own at all?
+
+If Claude marks parts as a guess because it can't see inside the app, keep that mark. A drawing that says "guess" is more honest than one that doesn't.
+
+<details>
+<summary>My three apps are all the same kind</summary>
+
+Which one of them could you use with no internet? What does that say about its parts?
+</details>
+
+## Step 3: Draw the third, and find the odd one
+
+Draw the third app the same way. Now put the three side by side.
+
+Write one sentence in `ANSWERS.md`, under "Looks like X but is Y": one app, what it looks like, what it really is, and the part that shows it. Compare with your prediction. Were you right?
+
+Fill the table under "My drawings": the file, the shape and the part you're least sure of, for each app.
+
+<details>
+<summary>I can't tell which app is the odd one</summary>
+
+Which of the four parts does one of your drawings have none of? What would that app do on a phone with no internet?
+</details>
+
+## Step 4: Count the tickets yourself
+
+Pick one of the three that has a web version. Open it in Chrome, open the developer tools on the Network tab, and do one action, like typing in a search box.
+
+Count the lines. Read the first digit of each status number. Look at the Name column and say whose kitchen the first one went to.
+
+Don't paste a ticket into a conversation, because it may carry something about you. Describe it to Claude in words if you want help.
+
+<!-- picture to come: 4-network-tab.png, a real Network tab after one search, only the Name and Status columns visible. Needs a live browser session with devtools; not made here. -->
+
+<details>
+<summary>I got a different number than I expected</summary>
+
+Is a picture or a style file a ticket too? What was it for, and is it data?
+</details>
+
+## Step 5: Ask Claude to disagree
+
+Pick one drawing you think is nearly right. Tell Claude what you suspect is wrong with it, and ask it to disagree with you. Don't accept the first drawing as it is.
+
+In our run, Claude was asked to disagree with the WhatsApp drawing. A little shorter:
+
+> **Where I disagree.** The arrows already go kitchen, push, friend. Follow the arrows rather than the boxes. [...] Think of the push service as a **doorbell**. It tells your friend's phone, "something is waiting, wake up." [...] It isn't always used. If your friend has WhatsApp open, the kitchen delivers straight to their phone.
+
+Decide who is right, change the drawing if you agree, and write what you asked, what it said and what you chose under "Where Claude disagreed".
+
+<details>
+<summary>I accepted Claude's first drawing</summary>
+
+Say what you think is wrong with the drawing. Then ask Claude to disagree with you.
+</details>
+
+## Step 6: Read a template
+
+Open `menu/`. Pick the template that looks most like one of your apps. Ask Claude to explain what changes between that template's drawing and yours. Read it, don't change anything in `menu/`.
+
+In our run, comparing Google Maps with the booking template, Claude said, a little shorter:
+
+> **The tap reads in Maps, but writes in booking.** In Maps, searching only asks for places. The storeroom doesn't change. In booking, pressing "Book" saves something new. After the tap, the storeroom is different.
+
+Which change would matter most for your app? Write it under "The menu".
+
+## Evidence
+
+This part comes from a place Claude can't see. In `ANSWERS.md`, under "Evidence", write the app and the action, how many tickets it sent, the first digit of each status number, and whose kitchen the first one went to. A made-up student's looked like this:
+
+![An Evidence part filled in, with the number of tickets and the whose-kitchen line](readme-pictures/3-evidence.png)
+
+You can also put a screenshot of only the Name and Status columns in `evidence/`.
+
+## Send it
+
+Open this challenge on the course's Exercises tab. Send exactly three drawings from `drawings/`, as `.md` or `.txt` files, and your `ANSWERS.md`. The course checks their shape. Each drawing needs at least three parts in [brackets] and the word "ticket". `ANSWERS.md` needs two lines under "Before I asked", three rows in the table, the "Looks like X but is Y" part filled, and the number of tickets in Evidence. It can't tell if a drawing is right, so the self-check below is the real check.
+
+## Self-check
+
+- Did you write your three apps and your prediction before the first drawing?
+- Does each drawing show the parts, where each runs, and what one tap sends?
+- Is the "looks like X but is Y" sentence in your own words, and does the reason point at a part?
+- Did you count the tickets from your own browser, and is the number in `ANSWERS.md`?
+- Can you say which of your three has the fewest parts, and why that is enough for it?
+- Did you ask Claude to disagree with one of your drawings, and what did it say?
+
+## Going further
+
+Pick a fourth app of a very different shape, like a calculator. Say what each part would be if it had that part.
+
+## Key learning points
+
+Answer these in `ANSWERS.md`, about your own drawings.
+
+1. Which part is in your drawings that you didn't know the name of before today?
+2. Where does the secret live in each app, and where can it not live?
+3. What did one tap send, line by line?
+4. Which app was not the shape it looked like, and what in the drawing shows it?
+
+## What is made up
+
+The bus app, bank and podcast drawings and the answers shown in the pictures are a made-up student's. The three apps you draw are real.
